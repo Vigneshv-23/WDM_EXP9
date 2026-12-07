@@ -37,5 +37,3 @@ The Twitter dataset containing 31,962 examples was successfully processed using 
 
 ### Result:
 Thus, preprocessing techniques on Twitter data were successfully implemented using Altair RapidMiner Studio.
-
-One small note: Indha latest screenshot execution successful-nu confirm pannudhu; number removal rule add pannirukkiya-nu mattum screenshot-la theriyala.
